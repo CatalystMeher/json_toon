@@ -5,7 +5,7 @@ Convert Python data structures to/from **TOON** (Token-Oriented Object Notation)
 ## Installation
 
 ```bash
-pip install json_toon
+pip install json-toon
 ```
 
 ## What is TOON?
